@@ -1,0 +1,1109 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour and Travels chetan | Jaipur Car Rental & Tours</title>
+    <meta name="description" content="Explore Jaipur with Swift Dzire, Innova Crysta, Toyota Etios, and Tempo Traveller. Tour packages include Amer Fort, Hawa Mahal, City Palace, and more.">
+    <meta name="keywords" content="Jaipur car rental, tour packages Jaipur, Amer Fort, Hawa Mahal, car hire">
+    <meta name="author" content="Tour and Travels chetan">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Tour and Travels chetan | Jaipur Tours & Car Hire">
+    <meta property="og:description" content="Discover Jaipur with our premium car rental and tour packages. Visit iconic landmarks like Hawa Mahal, Amer Fort, and more.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1580319120795-23d0b6ff25f4?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://www.chetancarental.com">
+    <meta property="og:type" content="website">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tour and Travels chetan | Jaipur Tours & Car Hire">
+    <meta name="twitter:description" content="Discover Jaipur with our premium car rental and tour packages. Visit iconic landmarks like Hawa Mahal, Amer Fort, and more.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1580319120795-23d0b6ff25f4?auto=format&fit=crop&w=1200&q=80">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://example.com/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #FFF8E8, #FFEFD5, #FFF0DB);
+            color: #2d2d2d;
+            scroll-behavior: smooth;
+            line-height: 1.6;
+        }
+        section {
+            margin: 30px 0;
+            padding: 30px 0;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            font-size: 2.3rem;
+            background: linear-gradient(90deg, #E63946, #1A659E);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            color: transparent;
+            animation: colorFluctuate 3s ease-in-out infinite;
+            margin-bottom: 20px;
+        }
+        @keyframes colorFluctuate {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .navbar {
+            background: linear-gradient(135deg, #E63946, #1A659E);
+            color: #fff;
+            padding: 10px 0;
+        }
+        .nav-link {
+            color: #fff !important;
+            font-size: 1rem;
+            padding: 8px 15px;
+        }
+        .nav-link:hover, .nav-link:focus {
+            color: #FFD700 !important;
+        }
+        .section-hero {
+            background: linear-gradient(135deg, rgba(230,57,70,0.85), rgba(26,101,158,0.75)), url('https://images.unsplash.com/photo-1580319120795-23d0b6ff25f4?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+            padding: 120px 0;
+            position: relative;
+        }
+        .section-hero .hero-content {
+            position: relative;
+            z-index: 1;
+            background: rgba(0,0,0,0.2);
+            padding: 25px;
+            border-radius: 12px;
+            animation: fadeInHero 1s ease-in;
+        }
+        .section-hero::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.3);
+        }
+        .section-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            margin-bottom: 15px;
+        }
+        .section-hero p {
+            font-size: 1.5rem;
+            font-weight: 300;
+        }
+        @keyframes fadeInHero {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fleet-card {
+            background: linear-gradient(135deg, #FFEFD5, #FFF8DC);
+            border: 2px solid #FFD700;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+        }
+        .fleet-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .fleet-card img {
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            width: 100%;
+        }
+        .fleet-table {
+            margin-top: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .fleet-table th {
+            background: linear-gradient(45deg, #E63946, #1A659E);
+            color: #fff;
+            font-size: 1rem;
+        }
+        .fleet-table td {
+            background: #fff;
+            border: 1px solid #dee2e6;
+            font-size: 0.95rem;
+        }
+        .fleet-table tr:hover {
+            background: #FFEFD5;
+        }
+        .services-card {
+            background: linear-gradient(135deg, #90EE90, #32CD32);
+            color: #fff;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+        }
+        .services-card i {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .package-card {
+            background: linear-gradient(135deg, #FFDAB9, #FFE4B5);
+            border: 3px solid #FF6347;
+            border-radius: 12px;
+            padding: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            cursor: pointer;
+            height: 100%;
+        }
+        .package-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 25px rgba(255,99,71,0.3);
+        }
+        .package-card img {
+            border-radius: 10px;
+            margin-bottom: 12px;
+            height: 180px;
+            object-fit: cover;
+            width: 100%;
+            loading: lazy;
+        }
+        .btn-book {
+            background: linear-gradient(45deg, #FF4500, #FF8C00);
+            color: #fff;
+            font-weight: 600;
+            border-radius: 50px;
+            padding: 10px 25px;
+            transition: transform 0.3s, background 0.3s;
+            border: none;
+            font-size: 1rem;
+        }
+        .btn-book:hover, .btn-book:focus {
+            transform: scale(1.08);
+            background: linear-gradient(45deg, #FF8C00, #FF4500);
+        }
+        .sticky-book-btn {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            z-index: 1000;
+            background: #E63946;
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            display: none;
+            animation: bounce 2s infinite;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .sticky-book-btn:focus {
+            outline: 2px solid #FFD700;
+            outline-offset: 2px;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-8px); }
+            60% { transform: translateY(-4px); }
+        }
+        #about h5 {
+            margin-top: 30px;
+            color: #E63946;
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+        .section-contact {
+            background: linear-gradient(135deg, #1A659E, #E63946);
+            color: #fff;
+            padding: 60px 0;
+            text-align: center;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        .section-contact h2 {
+            color: #ffffff;
+            background: none;
+            font-size: 2.5rem;
+        }
+        .contact-btn {
+            margin: 10px;
+            padding: 12px 30px;
+            border-radius: 50px;
+            color: #ffffff;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1rem;
+            background: rgba(255,255,255,0.25);
+            border: 2px solid rgba(255,255,255,0.4);
+            transition: transform 0.3s, background 0.3s;
+        }
+        .contact-btn:hover, .contact-btn:focus {
+            transform: scale(1.08);
+            background: rgba(255,255,255,0.35);
+        }
+        .gallery .gallery-img {
+            border-radius: 12px;
+            margin-bottom: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            height: 340px;
+            object-fit: cover;
+            width: 100%;
+            loading: lazy;
+            border: 1px solid #ddd;
+        }
+        .gallery .gallery-img:hover, .gallery .gallery-img:focus {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .gallery .gallery-item {
+            background: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            margin-bottom: 15px;
+        }
+        .gallery .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        .gallery .gallery-item p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #2d2d2d;
+            font-weight: 500;
+        }
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.85);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.3s;
+        }
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        .lightbox .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: #fff;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        .lightbox .close-btn:hover, .lightbox .close-btn:focus {
+            color: #E63946;
+        }
+        .modal-content {
+            border-radius: 12px;
+            border: none;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+        .modal-header {
+            background: linear-gradient(45deg, #E63946, #1A659E);
+            color: #fff;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+        .loading-spinner {
+            display: none;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #E63946;
+            border-radius: 50%;
+            width: 35px;
+            height: 35px;
+            animation: spin 1s linear infinite;
+            margin: 12px auto;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .form-control, .form-select {
+            border: 2px solid #1A659E !important;
+            color: #2d2d2d !important;
+            border-radius: 6px;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+        .form-label {
+            color: #1A659E !important;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: #E63946 !important;
+            box-shadow: 0 0 0 0.2rem rgba(230,57,70,0.25) !important;
+        }
+        .is-invalid {
+            border-color: #dc3545 !important;
+        }
+        .invalid-feedback {
+            display: none;
+            color: #dc3545;
+            font-size: 0.85rem;
+        }
+        .is-invalid ~ .invalid-feedback {
+            display: block;
+        }
+        .guest-inputs {
+            display: flex;
+            gap: 10px;
+        }
+        .no-object-fit .gallery-img,
+        .no-object-fit .package-card img {
+            background-size: cover;
+            background-position: center;
+        }
+        @media (max-width: 768px) {
+            .section-hero { padding: 80px 0; }
+            .section-hero h1 { font-size: 2.5rem; }
+            .section-hero p { font-size: 1.2rem; }
+            section h2 { font-size: 1.8rem; }
+            .package-card img { height: 140px; }
+            .fleet-card img { height: 160px; }
+            .navbar-brand { font-size: 1.4rem; }
+            .nav-link { font-size: 0.9rem; }
+            .guest-inputs { flex-direction: column; }
+            .gallery .gallery-img { height: 280px; }
+            .row-cols-md-3 > .col { flex: 0 0 100%; max-width: 100%; }
+            .sticky-book-btn { padding: 8px 12px; font-size: 0.85rem; }
+            .contact-buttons { flex-direction: column; }
+            .form-control, .form-select { margin-bottom: 8px; font-size: 0.9rem; }
+            .services-card { flex-direction: column; text-align: center; font-size: 0.9rem; }
+            .contact-btn { padding: 10px 20px; font-size: 0.9rem; }
+            .section-contact { padding: 40px 0; }
+            .section-contact h2 { font-size: 2rem; }
+        }
+        @media (max-width: 576px) {
+            .section-hero { padding: 60px 0; }
+            .section-hero h1 { font-size: 2rem; }
+            .section-hero p { font-size: 1rem; }
+            .package-card { padding: 12px; }
+            .fleet-card { padding: 12px; }
+            .btn-book { padding: 8px 20px; font-size: 0.9rem; }
+            .gallery .gallery-img { height: 220px; }
+            .row-cols-md-3 > .col { flex: 0 0 100%; max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#" aria-label="Tour and Travels chetan Home">
+                <i class="fas fa-car-side me-2" style="font-size: 1.8rem; color: #FFD700;"></i>
+                <span class="ttc">TTC</span> <span class="car">Tour and Travels chetan</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#fleet">Fleet</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#booking">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Jaipur Car Rental & Tours</h1>
+                <p>Discover the Pink City with comfort and style</p>
+                <a href="#booking" class="btn btn-book mt-3" aria-label="Book your tour now">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container my-5">
+        <h2>About Us</h2>
+        <p>Tour and Travels chetan offers premier car rental and tour services in Jaipur. Explore iconic forts, palaces, and vibrant markets with our professional drivers and sanitized vehicles.</p>
+        <h5>Safety & Rules</h5>
+        <ul>
+            <li>All vehicles sanitized before every trip.</li>
+            <li>Seat belts mandatory.</li>
+            <li>Adhere to vehicle occupancy limits.</li>
+            <li>No smoking inside vehicles.</li>
+            <li>Extra hill charges may apply for Nahargarh and Jaigarh Forts.</li>
+        </ul>
+        <div class="row mt-4">
+            <div class="col-md-3 text-center">
+                <i class="fas fa-car fa-2x" style="color: #E63946;"></i>
+                <h4>Car Hire</h4>
+                <p>Trusted car rental services for years.</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <i class="fas fa-shield-alt fa-2x" style="color: #E63946;"></i>
+                <h4>Quality Services</h4>
+                <p>Exceptional comfort and safety.</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <i class="fas fa-clock fa-2x" style="color: #E63946;"></i>
+                <h4>24/7 Support</h4>
+                <p>Round-the-clock customer care.</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <i class="fas fa-truck fa-2x" style="color: #E63946;"></i>
+                <h4>Best Fleet</h4>
+                <p>AC and Non-AC cabs with drivers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="fleet" class="container my-5">
+        <h2>Our Fleet & Rates</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3">
+            <div class="col">
+                <div class="fleet-card">
+                    <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Dzire/11387/1758802554630/front-left-side-47.jpg" alt="Swift Dzire sedan for city tours" loading="lazy" class="img-fluid">
+                    <h5>Swift Dzire</h5>
+                    <p>Comfortable sedan for 1-4 passengers.</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="fleet-card">
+                    <img src="https://i.pinimg.com/736x/da/97/3b/da973ba7892cfaa37e924af3f1368f14.jpg" alt="Innova Crysta SUV for group tours" loading="lazy" class="img-fluid">
+                    <h5>Innova Crysta</h5>
+                    <p>Spacious SUV for 1-5 passengers.</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="fleet-card">
+                    <img src="https://images.unsplash.com/photo-1657872737697-737a2d123ef2?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Toyota Etios sedan for reliable travel" loading="lazy" class="img-fluid">
+                    <h5>Toyota Etios</h5>
+                    <p>Reliable sedan for 1-4 passengers.</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="fleet-card">
+                    <img src="https://buscdn.cardekho.com/in/force/traveller-3050/force-traveller-3050.jpg?impolicy=resize&imwidth=480" alt="Tempo Traveller van for large groups" loading="lazy" class="img-fluid">
+                    <h5>Tempo Traveller</h5>
+                    <p>Ideal for groups of 12-16 passengers.</p>
+                </div>
+            </div>
+        </div>
+        <h5 class="mt-4">Vehicle Rates</h5>
+        <table class="table table-striped table-hover fleet-table">
+            <thead>
+                <tr>
+                    <th scope="col">Vehicle</th>
+                    <th scope="col">Per Km (?)</th>
+                    <th scope="col">Hill Charge (Nahargarh & Jaigarh Forts)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Swift Dzire</td>
+                    <td>12</td>
+                    <td>?400</td>
+                </tr>
+                <tr>
+                    <td>Innova Crysta</td>
+                    <td>18</td>
+                    <td>?500</td>
+                </tr>
+                <tr>
+                    <td>Toyota Etios</td>
+                    <td>12</td>
+                    <td>?400</td>
+                </tr>
+                <tr>
+                    <td>Tempo Traveller</td>
+                    <td>25</td>
+                    <td>?1000</td>
+                </tr>
+            </tbody>
+        </table>
+        <h5 class="mt-4">Services Offered</h5>
+        <div class="row row-cols-1 row-cols-md-2 g-3">
+            <div class="col">
+                <div class="services-card">
+                    <i class="fas fa-plane-arrival"></i>
+                    <p>Airport Pickup/Drop</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="services-card">
+                    <i class="fas fa-road"></i>
+                    <p>Outstation Trips</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="services-card">
+                    <i class="fas fa-clock"></i>
+                    <p>Hourly Rentals</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="services-card">
+                    <i class="fas fa-city"></i>
+                    <p>Full Day City Tours</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="services-card">
+                    <i class="fas fa-suitcase-rolling"></i>
+                    <p>Customized Packages</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="services-card">
+                    <i class="fas fa-user-tie"></i>
+                    <p>Driver with Local Knowledge</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tours" class="container my-5">
+        <h2>Our Tour Packages</h2>
+        <p>Explore our curated tour packages with detailed itineraries.</p>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal1" role="button" aria-label="View Jaipur City Day 1 tour details">
+                    <img src="https://plus.unsplash.com/premium_photo-1661963054563-ce928e477ff3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Jaigarh Fort in Jaipur City Day 1 tour" loading="lazy">
+                    <h5>Jaipur City Day 1</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Jaipur City Day 1')">Add to Booking</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal2" role="button" aria-label="View Jaipur City Day 2 tour details">
+                    <img src="https://plus.unsplash.com/premium_photo-1697730318734-2ffb7e5a0bfc?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Hawa Mahal in Jaipur City Day 2 tour" loading="lazy">
+                    <h5>Jaipur City Day 2</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Jaipur City Day 2')">Add to Booking</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal3" role="button" aria-label="View Ajmer Pushkar tour details">
+                    <img src="https://plus.unsplash.com/premium_photo-1697729460658-6a831a518d2a?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Ajmer Dargah in Ajmer Pushkar tour" loading="lazy">
+                    <h5>Ajmer Pushkar</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Ajmer Pushkar')">Add to Booking</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal4" role="button" aria-label="View Pilgrimage tour details">
+                    <img src="https://www.shyamparivar.com/uploads/gallery/khatu-shyam-ji-hd-wallpaper-4k.jpg" alt="Khatu Shyam Ji Mandir in pilgrimage tour" loading="lazy">
+                    <h5>Khatu Shyam Ji Mandir, Salasar Mandir, Rani Sati Mandir</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Khatu Shyam Ji Mandir, Salasar Mandir, Rani Sati Mandir')">Add to Booking</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal5" role="button" aria-label="View Chokhi Dhani tour details">
+                    <img src="https://images.unsplash.com/photo-1689649539122-a2ef8d486b03?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chokhi Dhani cultural experience" loading="lazy">
+                    <h5>Chokhi Dhani</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Chokhi Dhani')">Add to Booking</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal6" role="button" aria-label="View Udaipur tour details">
+                    <img src="https://images.unsplash.com/photo-1706961121527-4017856774c7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774" alt="Lake Pichola in Udaipur tour" loading="lazy">
+                    <h5>Udaipur Tour</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Udaipur Tour')">Add to Booking</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal7" role="button" aria-label="View Agra tour details">
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=871" alt="Taj Mahal in Agra tour" loading="lazy">
+                    <h5>Agra Tour</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Agra Tour')">Add to Booking</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal8" role="button" aria-label="View Manali tour details">
+                    <img src="https://images.unsplash.com/photo-1609920658906-8223bd289001?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=301" alt="Rohtang Pass in Manali tour" loading="lazy">
+                    <h5>Manali Tour</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Manali Tour')">Add to Booking</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="package-card" data-bs-toggle="modal" data-bs-target="#tourModal9" role="button" aria-label="View Jammu & Kashmir tour details">
+                    <img src="https://plus.unsplash.com/premium_photo-1697730150003-26a1d469adb4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774" alt="Dal Lake in Jammu & Kashmir tour" loading="lazy">
+                    <h5>Jammu & Kashmir Tour</h5>
+                    <button class="btn btn-book mt-2" onclick="addTourToBooking(event, 'Jammu & Kashmir Tour')">Add to Booking</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals for Tour Details -->
+    <div class="modal fade" id="tourModal1" tabindex="-1" aria-labelledby="tourModal1Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal1Label">Jaipur City Day 1 Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Start with Amer Fort, Nahargarh Fort, Jaigarh Fort, and Bapu Bazaar for shopping.</p>
+                    <img src="https://images.unsplash.com/photo-1599662244188-0c4a13940125?auto=format&fit=crop&w=800&q=80" alt="Amer Fort in Jaipur" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://plus.unsplash.com/premium_photo-1661963054563-ce928e477ff3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Jaigarh Fort in Jaipur" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Jaipur City Day 1')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tourModal2" tabindex="-1" aria-labelledby="tourModal2Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal2Label">Jaipur City Day 2 Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Hawa Mahal, City Palace, Jantar Mantar, Birla Mandir, Albert Hall Museum, Masala Chowk, Jal Mahal.</p>
+                    <img src="https://plus.unsplash.com/premium_photo-1697730318734-2ffb7e5a0bfc?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Hawa Mahal in Jaipur" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1660416432340-3774fdf32b31?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Birla Mandir in Jaipur" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Jaipur City Day 2')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tourModal3" tabindex="-1" aria-labelledby="tourModal3Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal3Label">Ajmer Pushkar Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Visit Ajmer Dargah and Pushkar Lake.</p>
+                    <img src="https://plus.unsplash.com/premium_photo-1697729460658-6a831a518d2a?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Ajmer Dargah" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://plus.unsplash.com/premium_photo-1697729460658-6a831a518d2a?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Pushkar Lake" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Ajmer Pushkar')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tourModal4" tabindex="-1" aria-labelledby="tourModal4Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal4Label">Khatu Shyam Ji Mandir, Salasar Mandir, Rani Sati Mandir Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Pilgrimage to Khatu Shyam Ji, Salasar, and Rani Sati Mandir.</p>
+                    <img src="https://www.shyamparivar.com/uploads/gallery/khatu-shyam-ji-hd-wallpaper-4k.jpg" alt="Khatu Shyam Ji Mandir" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1571977242567-9d0d111ec4f5?auto=format&fit=crop&w=800&q=80" alt="Salasar Mandir" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Khatu Shyam Ji Mandir, Salasar Mandir, Rani Sati Mandir')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tourModal5" tabindex="-1" aria-labelledby="tourModal5Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal5Label">Chokhi Dhani Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Experience Rajasthani culture at Chokhi Dhani.</p>
+                    <img src="https://images.unsplash.com/photo-1689649539122-a2ef8d486b03?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chokhi Dhani cultural village" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://plus.unsplash.com/premium_photo-1697730318734-2ffb7e5a0bfc?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chokhi Dhani traditional setup" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Chokhi Dhani')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tourModal6" tabindex="-1" aria-labelledby="tourModal6Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal6Label">Udaipur Tour Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Visit City Palace, Lake Pichola, Jagdish Temple, Saheliyon Ki Bari, Fateh Sagar Lake, and more palaces like Jag Mandir and Monsoon Palace.</p>
+                    <img src="https://images.unsplash.com/photo-1706961121527-4017856774c7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774" alt="Lake Pichola in Udaipur" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1696861761637-5d6621cf5fd0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=387" alt="City Palace in Udaipur" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1602339752474-f77aa7bcaecd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Jagdish Temple in Udaipur" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Udaipur Tour')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tourModal7" tabindex="-1" aria-labelledby="tourModal7Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal7Label">Agra Tour Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Visit Taj Mahal, Agra Fort, Mehtab Bagh, Itmad-ud-Daulah's Tomb, and Fatehpur Sikri.</p>
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=871" alt="Taj Mahal in Agra" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1588594649461-1e89f3d0f9e0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Agra Fort in Agra" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1564507592333-cbc4b0217e6b?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Fatehpur Sikri in Agra" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Agra Tour')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tourModal8" tabindex="-1" aria-labelledby="tourModal8Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal8Label">Manali Tour Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Visit Rohtang Pass, Solang Valley, Hadimba Temple, Vashisht Hot Springs, Manikaran, and adventure activities like paragliding.</p>
+                    <img src="https://images.unsplash.com/photo-1609920658906-8223bd289001?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=301" alt="Rohtang Pass in Manali" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1606667544139-81e47935d769?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=435" alt="Solang Valley in Manali" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1597072689982-0887c56ac2c0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Hadimba Temple in Manali" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Manali Tour')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tourModal9" tabindex="-1" aria-labelledby="tourModal9Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tourModal9Label">Jammu & Kashmir Tour Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Full itinerary: Visit Dal Lake, Pahalgam, Gulmarg, Sonamarg, Shri Amarnath Temple, Vaishno Devi, and houseboat stays in Srinagar.</p>
+                    <img src="https://plus.unsplash.com/premium_photo-1697730150003-26a1d469adb4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774" alt="Dal Lake in Jammu & Kashmir" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1579275542271-2b0c38f5f3f9?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Gulmarg in Jammu & Kashmir" class="img-fluid mb-2" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1589459531850-78c313b89b8a?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Pahalgam in Jammu & Kashmir" class="img-fluid mb-2" loading="lazy">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" onclick="addTourToBooking(event, 'Jammu & Kashmir Tour')">Add to Booking</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="gallery" class="gallery container my-5">
+        <h2>Gallery</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Hawa Mahal in Jaipur" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Hawa Mahal</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1534757725210-578f70abd381?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Jantar Mantar in Jaipur" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Jantar Mantar</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1477586957327-847a0f3f4fe3?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Jal Mahal in Jaipur" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Jal Mahal</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1667099639128-4b10f464f4a2?q=80&w=873&auto=format&fit=crop&ixlib=rb-4.0.3" alt="City Palace in Jaipur" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>City Palace</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1602339752474-f77aa7bcaecd?q=80&w=873&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Patrika Gate" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Patrika Gate</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1567255097545-018d2b9c414c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Taj Mahal" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Taj Mahal</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1722477249866-0a920e6d3013?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Lotus Temple" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Lotus Temple</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1706196443573-7cf997b94b8c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=474" alt="Prem Mandir" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Prem Mandir</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1648217516771-74a081268aac?q=80&w=373&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Narahgarh Fort in Jaipur" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Narahgarh Fort</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://plus.unsplash.com/premium_photo-1697730318734-2ffb7e5a0bfc?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Birla Mandir in Jaipur" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Birla Mandir</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1660416432340-3774fdf32b31?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Jaigarh Fort in Jaipur in Jaipur" class="gallery-img" loading="lazy" onclick="openLightbox(this.src, this.alt)" tabindex="0" onkeydown="if(event.key === 'Enter') openLightbox(this.src, this.alt)">
+                    <p>Jaigarh Fort</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="container my-5">
+        <h2>Book Your Tour</h2>
+        <p>Select your tours above and fill in the details below to book.</p>
+        <form id="tourBookingForm" action="https://formspree.io/f/xblzzebn" method="POST" autocomplete="off">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="name" name="Name" required aria-describedby="name-error" placeholder="Enter your full name" autocomplete="off">
+                    <div id="name-error" class="invalid-feedback">Please enter your full name.</div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" id="email" name="Email" required aria-describedby="email-error" placeholder="Enter your email" autocomplete="off">
+                    <div id="email-error" class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label for="phone" class="form-label">Phone Number</label>
+                    <input type="tel" class="form-control" id="phone" name="Phone" pattern="[0-9]{10}" required aria-describedby="phone-error" placeholder="Enter 10-digit phone" autocomplete="off">
+                    <div id="phone-error" class="invalid-feedback">Please enter a valid 10-digit phone number.</div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label for="date" class="form-label">Preferred Date</label>
+                    <input type="date" class="form-control" id="date" name="Date" required aria-describedby="date-error" min="2025-10-11" autocomplete="off">
+                    <div id="date-error" class="invalid-feedback">Please select a valid future date.</div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label for="vehicle" class="form-label">Vehicle Type</label>
+                    <select class="form-select" id="vehicle" name="Vehicle" required autocomplete="off">
+                        <option value="">Select Vehicle</option>
+                        <option value="Swift Dzire">Swift Dzire</option>
+                        <option value="Toyota Etios">Toyota Etios</option>
+                        <option value="Innova Crysta">Innova Crysta</option>
+                        <option value="Tempo Traveller">Tempo Traveller</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a vehicle type.</div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Number of Passengers</label>
+                    <div class="guest-inputs">
+                        <input type="number" class="form-control" id="adults" name="Adults" placeholder="Adults (1-16)" min="1" max="16" value="2" required aria-describedby="adults-error" autocomplete="off">
+                        <div id="adults-error" class="invalid-feedback">Please enter 1-16 adults.</div>
+                        <input type="number" class="form-control" id="children" name="Children" placeholder="Children (0-10)" min="0" max="10" value="0" required aria-describedby="children-error" autocomplete="off">
+                        <div id="children-error" class="invalid-feedback">Please enter 0-10 children.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="selectedTours" class="form-label">Selected Tours</label>
+                <textarea class="form-control" id="selectedTours" name="Selected Tours" rows="3" readonly placeholder="Selected tours will appear here" autocomplete="off"></textarea>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label for="option" class="form-label">Booking Option</label>
+                    <select class="form-select" id="option" name="Option" required autocomplete="off">
+                        <option value="request">Booking Request</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a booking option.</div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Additional Message</label>
+                <textarea class="form-control" id="message" name="Message" rows="3" placeholder="Any special requests?" autocomplete="off"></textarea>
+            </div>
+            <button type="submit" class="btn btn-book">Submit Tour Booking</button>
+            <div class="loading-spinner" id="tour-loading-spinner"></div>
+        </form>
+    </section>
+
+    <section id="contact" class="section-contact">
+        <div class="container text-center">
+            <h2>Contact Us</h2>
+            <div class="contact-buttons d-flex justify-content-center flex-wrap">
+                <a href="tel:+919079949253 , 7891577372" class="contact-btn" aria-label="Call us at +91-9079949253 ,7891577372"><i class="fas fa-phone me-2"></i>Call Now</a>
+                <a href="https://api.whatsapp.com/send?phone=919079949253 , 7891577372&text=Hi" class="contact-btn" aria-label="Message us on WhatsApp"><i class="fab fa-whatsapp me-2"></i>WhatsApp</a>
+                <a href="mailto:tourandtravels0503@gmail.com" class="contact-btn" aria-label="Email us at tourandtravels0503@gmail.com"><i class="fas fa-envelope me-2"></i>Email Us</a>
+            </div>
+            <div class="contact-info mt-3">
+                <p><strong>Phone:</strong> +91-9079949253 , 7891577372</p>
+                <p><strong>Email:</strong> tourandtravels0503@gmail.com</p>
+                <p><strong>Address:</strong> Mahavir Nagar, Durgapura Flyover, Tonk Road, Jaipur, 302018</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.772448104006!2d75.83227779999999!3d26.880237999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db56b02792993%3A0xc923957c72f859f4!2sMahavir%20Nagar%2C%20Jaipur%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v1726123456789!5m2!1sen!2sin" width="100%" height="250" style="border:0; border-radius: 10px; margin-top: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Tour and Travels chetan location in Jaipur"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <a href="#booking" class="sticky-book-btn" aria-label="Quick book now" tabindex="0">Book Now</a>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox">
+        <span class="close-btn" onclick="closeLightbox()" aria-label="Close lightbox" tabindex="0" onkeydown="if(event.key === 'Enter') closeLightbox()">&times;</span>
+        <img src="" alt="Lightbox image" id="lightbox-img">
+    </div>
+
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="successModalLabel">Booking Confirmed</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="modal-message"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-book" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-3" style="background: linear-gradient(135deg, #1A659E, #E63946); color: #fff;">
+        <p>© 2025 Tour and Travels chetan. All rights reserved.</p>
+        <div class="mt-2">
+            <a href="https://facebook.com/chetancarental" class="text-white mx-2" aria-label="Follow us on Facebook"><i class="fab fa-facebook fa-lg"></i></a>
+            <a href="https://instagram.com/chetancarental" class="text-white mx-2" aria-label="Follow us on Instagram"><i class="fab fa-instagram fa-lg"></i></a>
+            <a href="https://twitter.com/chetancarental" class="text-white mx-2" aria-label="Follow us on Twitter"><i class="fab fa-twitter fa-lg"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script>
+        if (!('objectFit' in document.documentElement.style)) {
+            document.documentElement.classList.add('no-object-fit');
+        }
+        function sanitizeInput(input) {
+            const div = document.createElement('div');
+            div.textContent = input;
+            return div.innerHTML;
+        }
+        function addTourToBooking(event, tourName) {
+            event.stopPropagation();
+            const selectedTours = document.getElementById('selectedTours');
+            const currentTours = selectedTours.value.split(', ').filter(Boolean);
+            if (!currentTours.includes(tourName)) {
+                currentTours.push(sanitizeInput(tourName));
+                selectedTours.value = currentTours.join(', ');
+            }
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        }
+        function openLightbox(src, alt) {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            img.src = src;
+            img.alt = alt;
+            lightbox.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        document.getElementById('tourBookingForm').addEventListener('submit', function(e) {
+            const spinner = document.getElementById('tour-loading-spinner');
+            spinner.style.display = 'block';
+            // Form validation can be added here if needed
+        });
+        window.addEventListener('scroll', function() {
+            const stickyBtn = document.querySelector('.sticky-book-btn');
+            if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 100) {
+                stickyBtn.style.display = 'none';
+            } else {
+                stickyBtn.style.display = 'inline-block';
+            }
+        });
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLightbox();
+            }
+        });
+        // Form validation
+        document.getElementById('tourBookingForm').addEventListener('submit', function(event) {
+            let isValid = true;
+            const inputs = this.querySelectorAll('input[required], select[required]');
+            inputs.forEach(input => {
+                if (!input.value.trim()) {
+                    input.classList.add('is-invalid');
+                    isValid = false;
+                } else {
+                    input.classList.remove('is-invalid');
+                }
+            });
+            if (!isValid) {
+                event.preventDefault();
+                alert('Please fill in all required fields.');
+            }
+        });
+    </script>
+</body>
+</html>
